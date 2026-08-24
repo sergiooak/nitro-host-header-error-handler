@@ -1,0 +1,12 @@
+{
+  "name": "nitro-host-header-crash",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nitro build",
+    "start": "node .output/server/index.mjs"
+  },
+  "devDependencies": {
+    "nitropack": "latest"
+  }
+}
